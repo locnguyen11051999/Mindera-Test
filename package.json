@@ -1,0 +1,46 @@
+{
+  "name": "shopify-headless-storefront",
+  "version": "1.0.0",
+  "description": "A beautiful headless Shopify product listing page built with Next.js, React, and TypeScript",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "next dev",
+    "dev:backend": "cd server && npm run dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "api-dev": "ts-node-dev --respawn --transpile-only api-backup/server.ts"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.1",
+    "@mui/material": "^7.3.1",
+    "@mui/system": "^7.3.1",
+    "@types/node-fetch": "^2.6.13",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "dotenv": "^16.3.1",
+    "next": "^15.4.6",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "concurrently": "^9.2.0",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "shopify",
+    "headless",
+    "storefront",
+    "nextjs",
+    "react",
+    "typescript",
+    "material-ui",
+    "mui"
+  ],
+  "author": "",
+  "license": "MIT"
+}
